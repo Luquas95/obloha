@@ -9,8 +9,8 @@ jobs:
   test:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
-      - uses: astral-sh/setup-uv@v6
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
         with:
           python-version: "3.12"
       - name: Install
@@ -28,7 +28,7 @@ jobs:
         run: uv run coverage report --omit='src/obloha/ui/*,src/obloha/cli.py,src/obloha/web.py' --fail-under=90
       - name: Upload snapshot report
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: snapshot-report
           path: snapshot_report.html
