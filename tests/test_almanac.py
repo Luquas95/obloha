@@ -1,6 +1,6 @@
 """Sun and Moon rise/set, twilight and planet visibility.
 
-Reference policy (see docs/VERIFY.md): exact ±1 min checks compare our
+Reference policy (see VERIFY in the internal docs): exact ±1 min checks compare our
 wrapper with Skyfield's independent ``risings_and_settings`` +
 ``find_discrete`` code path (consistency check). Published values for Prague
 (timeanddate.com / Hvězdářská ročenka, rounded to minutes) are checked with

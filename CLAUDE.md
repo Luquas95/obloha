@@ -38,7 +38,7 @@ přes `npm pack` / `pip download` do `scripts/_work`). Výsledky jsou v `src/obl
 2. Přidej `kind` do `EVENT_KINDS` (český popis pro filtr) a zavolej funkci
    v `compute_events`.
 3. Test do `tests/test_events.py` s referenční hodnotou (zdroj do komentáře,
-   neověřené do `docs/VERIFY.md`). Pojmy v `detail` se automaticky podtrhnou,
+   neověřené do `VERIFY.md` v interní dokumentaci). Pojmy v `detail` se automaticky podtrhnou,
    pokud jsou ve slovníčku (`beginner/glossary.py`).
 
 ## Jak přidat vrstvu mapy
@@ -55,3 +55,12 @@ přes `npm pack` / `pip download` do `scripts/_work`). Výsledky jsou v `src/obl
 - Testy nesmí volat síť (httpx přes `respx`, TLE fixtura v `tests/fixtures`).
 - Čas je vždy aware UTC uvnitř, převod do pásma místa jen při zobrazení.
 - Jádro nesmí importovat Textual. Pokrytí: celkem ≥ 85 %, bez UI ≥ 90 %.
+
+## Interní dokumentace
+
+Interní dokumentace projektu (specifikace, návrhy, plány, rozhodnutí, revize,
+poznámky k ověření, pracovní poznámky) se v tomto repozitáři nevede. Je
+v repozitáři interní dokumentace na Forgejo, ve složce `obloha/`. Hledej ji tam
+a nové interní dokumenty zakládej tam, ne sem. V tomto repozitáři je jen veřejná
+dokumentace (README, CHANGELOG, referenční dokumentace pro uživatele
+a přispěvatele).

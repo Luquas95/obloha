@@ -63,4 +63,4 @@ Viz sekce níže, doplněno skriptem `scripts/build_cities.py`.
   Názvy krajů (admin1) z npm balíčku **cities.json** (CC BY 4.0, GeoNames).
 * Časová pásma pocházejí z GeoNames, české exonymy (Vídeň, Mnichov…) jsou
   ručně doplněné v `scripts/build_cities.py`.
-* Nadmořské výšky nejsou v žádném z balíčků k dispozici (viz `docs/VERIFY.md`).
+* Nadmořské výšky nejsou v žádném z balíčků k dispozici.
