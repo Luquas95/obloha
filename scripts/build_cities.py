@@ -12,7 +12,7 @@ Sources (fetched into ``scripts/_work``):
 * Region (admin1) names: npm package ``cities.json`` (CC BY 4.0, GeoNames).
 
 Elevations are not part of any of these packages; the column stays NULL
-(see docs/VERIFY.md).
+(see VERIFY in the internal docs).
 
 Run: ``uv run python scripts/build_cities.py``
 """

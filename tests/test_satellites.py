@@ -2,7 +2,7 @@
 
 Pass times are compared with an independent direct call of Skyfield's
 ``EarthSatellite.find_events`` and visibility with an independent per-minute
-check of illumination × darkness (consistency checks, see docs/VERIFY.md).
+check of illumination × darkness (consistency checks, see VERIFY in the internal docs).
 """
 
 from datetime import UTC, datetime, timedelta

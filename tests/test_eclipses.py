@@ -2,7 +2,7 @@
 
 Reference values: NASA Five Millennium Canon of Lunar Eclipses and NASA
 solar eclipse local circumstances (eclipse.gsfc.nasa.gov), transcribed in
-docs/VERIFY.md. Times in UTC; Prague local time = UTC+2 in summer.
+VERIFY in the internal docs. Times in UTC; Prague local time = UTC+2 in summer.
 """
 
 from datetime import UTC, datetime

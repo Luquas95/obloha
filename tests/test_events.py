@@ -1,7 +1,7 @@
 """Calendar events.
 
 Reference times (UTC, rounded to minutes) are from the USNO "Phases of the
-Moon" and "Earth's Seasons" tables for 2026–2027 (see docs/VERIFY.md).
+Moon" and "Earth's Seasons" tables for 2026–2027 (see VERIFY in the internal docs).
 """
 
 from datetime import UTC, datetime

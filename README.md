@@ -201,6 +201,4 @@ přiblíží. Na úzkém displeji jsou dole velká tlačítka a menu `≡`.
 - **CelesTrak** – dráhy satelitů (stahují se za běhu).
 - **Open-Meteo** (CC BY 4.0) – předpověď oblačnosti (stahuje se za běhu).
 
-Podrobně v [`src/obloha/data/LICENSES.md`](src/obloha/data/LICENSES.md). Rozhodnutí
-v [`docs/DECISIONS.md`](docs/DECISIONS.md), co nebylo možné ověřit nezávisle v
-[`docs/VERIFY.md`](docs/VERIFY.md).
+Podrobně v [`src/obloha/data/LICENSES.md`](src/obloha/data/LICENSES.md).
